@@ -1,1 +1,1 @@
-Welcome to the fettuccine wiki!
+The aim of this project is to follow as closely as possible the philosophy behind [josephernest/void](https://github.com/josephernest/void), which is a very small website creation tool using [erusev/Parsedown](https://github.com/erusev/parsedown/) as the page content parser. 
