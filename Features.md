@@ -2,6 +2,8 @@ I would like to adapt the basic idea behind Void to be slightly more maintainble
 
 I would also like to implement a simple hook interface so that custom functionality may be introduced without needing to modify the original Fettuccine codebase. 
 
+I would also like to implement localization functionality through GetText Portable Object files.
+
 ## User Configuration
 * Define a custom regular expression against which category names are evaluated
 * Define a custom regular expression against which post/page names are evaluated
