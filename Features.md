@@ -6,6 +6,7 @@ Ideally `fettuccine` should aim to adapt the basic idea behind [Void](https://gi
 * Implement dependency injection for the post/page parsing (`Parsedown`), fettuccine's templating function, the url routing function (`RegexRouter`) etc.
 * Localization support through GetText Portable Object files
 * Small get/modify/set API for posts/pages... otp support?
+* Lightweight error handling functionality
 
 ## Available configuration options
 * _`site_name`_ Site name
@@ -26,9 +27,6 @@ Ideally `fettuccine` should aim to adapt the basic idea behind [Void](https://gi
 
 ## Pages
 * Implement category functionality
-
-## Error Handling
-
 
 ## Interoperability, Standards & Portability
 * [PSR-1](https://www.php-fig.org/psr/psr-1/)
