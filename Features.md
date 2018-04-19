@@ -36,5 +36,5 @@ Ideally `fettuccine` should aim to adapt the basic idea behind [Void](https://gi
 * [PSR-4](https://www.php-fig.org/psr/psr-4/)
 * [composer](https://www.github.com/composer/composer/) compatible 
 * PHP 7.1+ support 
-* basic WebAIM conformance for /examples/
+* basic WebAIM conformance for provided example code
 * ["loose dependencies"](https://en.wikipedia.org/wiki/Dependency_injection)
