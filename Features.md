@@ -5,7 +5,6 @@ Ideally `fettuccine` should aim to adapt the basic idea behind [Void](https://gi
 * Simple templating system following model-view-controller pattern
 * Implement dependency injection for the post/page parsing (`Parsedown`), fettuccine's templating function, the url routing function (`RegexRouter`) etc.
 * Localization support through GetText Portable Object files
-* Small get/modify/set API for posts/pages... otp support?
 * Lightweight error handling functionality
 
 ## Available configuration options
