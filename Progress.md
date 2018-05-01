@@ -1,8 +1,8 @@
 Ideally `fettuccine` should aim to adapt the basic idea behind [Void](https://github.com/josephernest/void) in a slightly more maintainble way- namely implementing an object-oriented paradigm while adhering to [PHP-FIG](https://www.php-fig.org)'s [PSR-1](https://www.php-fig.org/psr/psr-1/), [PSR-2](https://www.php-fig.org/psr/psr-2/), and [PSR-4](https://www.php-fig.org/psr/psr-4/) specifications.
 
-## High level feature wishlist
-* Lightweight 'hook' interface so that custom functionality can be introduced easily
-* Simple templating system following model-view-controller pattern
+## Overview
+* Lightweight 'hook' interface so that custom functionality can be introduced
+* Reorganized codebase following model-view-controller pattern
 * Implement dependency injection for the post/page parsing (`Parsedown`), fettuccine's templating function, the url routing function (`RegexRouter`) etc.
 * Localization support through GetText Portable Object files
 * Lightweight error handling functionality
