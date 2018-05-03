@@ -1,4 +1,4 @@
-Ideally `fettuccine` should aim to adapt the basic idea behind [Void](https://github.com/josephernest/void) in a slightly more maintainble way- namely implementing an object-oriented paradigm while attempting to remain as unopinionated and open-ended in design as possible.
+Ideally `fettuccine` should aim to adapt the basic idea behind [Void](https://github.com/josephernest/void) in a slightly more maintainble fashion, and should be considered a "friendly fork" of that script.
 
 `fettuccine` is a lightweight webpage creation platform. It is designed to be as unobtrusive and extensible as possible, and ships with a single model implementation: `Model\File`. Accordingly, `fettuccine` is able to display directories of files and individual files themselves with little to no configuration necessary on your part.
 
