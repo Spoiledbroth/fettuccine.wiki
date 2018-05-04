@@ -1,6 +1,4 @@
-Ideally `fettuccine` should aim to adapt the basic idea behind [Void](https://github.com/josephernest/void) in a slightly more maintainble OOP implementation, and should be considered a "friendly fork" of that script.
-
-## Feature overview
+## Overview
 * __Application__
     * __Adapted from Void__
         * Support for conversion of `Markdown` content to HTML5 (via erusev/Parsedown)
