@@ -5,6 +5,7 @@ The aim of this project is to follow as closely as possible the philosophy behin
 
 `fettuccine` implements a few additional features to ease the life of the webmaster, namely:
 * a simple HTML5 templating engine
+* a simple Markdown parser (erusev/Parsedown)
 * a debug function
 * error handling
     * off, display, log silently, log & display
