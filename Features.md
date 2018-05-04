@@ -2,13 +2,18 @@ Ideally `fettuccine` should aim to adapt the basic idea behind [Void](https://gi
 
 ## Feature overview
 * __Application__
-    * Lightweight "plugin" functionality (ie. develop additional functionality without modifying existing codebase)
+    * __Adapted from Void__
+        * Support for conversion of `Markdown` content to HTML5 (via erusev/Parsedown)
+        * Support for serving simple static files as pages
+            * Easily adapted to support basic weblog functionality
+    * Lightweight "plugin" implementation
+        * (ie. develop additional functionality without modifying existing codebase)
     * Localization using `GetText` .po files
-    * Support for conversion of Markdown content to HTML5
     * Optional configuration
     * Regex-based url routing 
         * support for lambda query variables or mod_rewrite style "pretty links" with zero configuration required
-        * support for matching and and instantiating multiple routes, ie. if you have a route defined for `/a/b` aswell as `[\/.*]/comments`, when visiting `/a/b/comments` both routes will be executed.
+        * support for matching and and instantiating multiple routes.
+            * (ie. if you have a route defined for `/a/b` aswell as `[\/.*]/comments`, when visiting `/a/b/comments` both routes will be executed.)
 * __Codebase__
     * Composer-compatible
     * Portable codebase
