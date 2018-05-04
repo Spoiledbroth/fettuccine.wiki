@@ -4,6 +4,7 @@ Ideally `fettuccine` should aim to adapt the basic idea behind [Void](https://gi
 * __Application__
     * Lightweight "plugin" functionality (ie. develop additional functionality without modifying existing codebase)
     * Localization using `GetText` .po files
+    * Support for conversion of Markdown content to HTML5
     * Optional configuration
     * Regex-based url routing 
         * support for lambda query variables or mod_rewrite style "pretty links" with zero configuration required
