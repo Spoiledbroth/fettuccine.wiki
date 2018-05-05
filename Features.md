@@ -15,8 +15,6 @@
         * Optional configuration
         * Regex-based url routing 
             * support for lambda query variables or mod_rewrite style "pretty links" with zero configuration required
-            * support for matching and and instantiating multiple routes.
-                * (ie. if you have a route defined for `/a/b` aswell as `[\/.*]/comments`, when visiting `/a/b/comments` both routes will be executed.)
 * __Codebase__
     * Composer-compatible
     * Portable codebase
