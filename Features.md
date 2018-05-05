@@ -1,17 +1,17 @@
 ## Overview
 * __Application__
-    * __Adapted from Void__
+    * __Inherited from Void__
         * Support for conversion of `Markdown` content to HTML5 (via erusev/Parsedown)
         * Support for serving simple static files as pages
             * easily extended to support basic weblog functionality (see `/examples/`)
-    * __Front-end__
+    * __Extended Front-end functionality__
         * Localization using `GetText` .po files
         * HTML5 templating engine
         * Debug functionality
             * dumps all objects for inspection
         * Friendly error handling
             * off, log silently, display, log & display
-    * __Back-end__
+    * __Extended Back-end functionality__
         * Optional configuration
         * Regex-based url routing 
             * support for lambda query variables or mod_rewrite style "pretty links" with zero configuration required
